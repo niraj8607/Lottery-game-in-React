@@ -1,0 +1,75 @@
+
+
+/* --- General Body Styling --- */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: radial-gradient(circle, #2c3e50, #1a252f);
+  color: #ecf0f1;
+}
+
+/* --- Main App Container --- */
+/* (Assuming your component is wrapped in an element with this class, 
+   or you can apply these styles directly to a root div in App.js) */
+.App {
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+/* --- Heading Styling --- */
+h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #f1c40f; /* Gold color */
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* --- Ticket Container Styling --- */
+.ticket {
+  display: flex;
+  gap: 20px; /* Space between the number balls */
+  justify-content: center;
+  padding: 25px;
+  background: linear-gradient(135deg, #34495e, #2c3e50);
+  border-radius: 15px;
+  box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.5), 0 5px 10px rgba(0,0,0,0.4);
+}
+
+/* --- Lottery Number "Ball" Styling --- */
+.ticket span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 100px;
+  background-color: #ecf0f1;
+  color: #2c3e50;
+  font-size: 2.5rem;
+  font-weight: 600;
+  border-radius: 50%; /* Makes it a circle */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 
+              inset 0 -3px 5px rgba(0, 0, 0, 0.2);
+  border: 5px solid #bdc3c7;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* --- Hover Effect for the Balls --- */
+.ticket span:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3), 
+              inset 0 -3px 5px rgba(0, 0, 0, 0.2);
+  color: #c0392b;
+}

@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: radial-gradient(circle, #2c3e50, #1a252f);
+  color: #ecf0f1;
+}
+
+/* --- Base Style for the Lottery Ball --- */
+.TicketNum {
+  /* Box Model & Sizing */
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 100px;
+  margin: 0 10px; /* Provides spacing if used next to each other */
+  border-radius: 50%; /* Perfect circle */
+
+  /* Typography */
+  color: #34495e;
+  font-family: 'Poppins', sans-serif; /* Assumes Poppins is loaded */
+  font-size: 2.5rem;
+  font-weight: 900;
+  text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.7);
+
+  /* --- The 3D & Glossy Effect --- */
+  
+  /* 1. Glossy Highlight: A radial gradient simulates light reflection */
+  background: radial-gradient(circle at 30% 30%, #ffffff, #bdc3c7);
+  
+  /* 2. Border for definition */
+  border: 1px solid #7f8c8d;
+
+  /* 3. Complex Shadows for Depth */
+  box-shadow: 
+    /* Inner shadow for curved depth */
+    inset -8px -8px 15px rgba(0, 0, 0, 0.25),
+    /* Outer shadow to lift it off the page */
+    0 10px 20px rgba(0, 0, 0, 0.4);
+
+  /* 4. Smooth transitions for interactivity */
+  transition: all 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+  
+  cursor: pointer;
+  user-select: none; /* Prevents text selection on click */
+}
+
+/* --- Hover Effect: Make it glow and lift --- */
+.TicketNum:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow:
+    inset -8px -8px 15px rgba(0, 0, 0, 0.25),
+    0 15px 30px rgba(241, 196, 15, 0.4); /* Glowing gold shadow */
+  color: #c0392b; /* Change number color on hover */
+}
+
+/* --- Active/Click Effect: Simulate a button press --- */
+.TicketNum:active {
+  transform: translateY(1px) scale(0.98);
+  box-shadow:
+    inset -4px -4px 10px rgba(0, 0, 0, 0.25),
+    0 5px 10px rgba(0, 0, 0, 0.3); /* Reduced shadow for "pressed" feel */
+}
